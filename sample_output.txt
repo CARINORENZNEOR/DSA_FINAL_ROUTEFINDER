@@ -1,0 +1,23 @@
+SAMPLE OUTPUT (illustrative)
+
+========================================================================
+ MUNICIPALITY ROUTE FINDER: CALBAYOG CITY
+ Graph Pathfinding Project | BFS and DFS
+========================================================================
+
+Enter starting node (example: N05): N05
+Enter destination node (example: N19): N19
+
+Choose an algorithm:
+1. Breadth-First Search (BFS)
+2. Depth-First Search (DFS)
+Enter choice (1 or 2): 1
+
+Algorithm used: BFS
+BFS finds a route with the fewest edges in this unweighted graph.
+
+ROUTE FOUND
+N05 -> N06 -> N07 -> N16 -> N17 -> N18 -> N19
+
+NOTE: Actual output depends on the finalized edge list and sorted neighbor order.
+The example above is illustrative; run the program for its current output.

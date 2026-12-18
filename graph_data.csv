@@ -1,0 +1,60 @@
+record_type,id_or_from,name_or_to,status
+NODE,N01,Maharlika Highway & Old Calbayog National Route,from supplied list
+NODE,N02,Maharlika Highway & Coastal/Diversion Road (South),from supplied list
+NODE,N03,Maharlika Highway & Calbayog Diversion Road (North),from supplied list
+NODE,N04,Capoocan-Dagum Diversion Road & Pagbalican Road,from supplied list
+NODE,N05,JD Avelino St. & Sen. Tomas Gomez St.,from supplied list
+NODE,N06,JD Avelino St. & Rueda St.,from supplied list
+NODE,N07,JD Avelino St. & Umbria St.,from supplied list
+NODE,N08,JD Avelino St. & Pajarito St.,from supplied list
+NODE,N09,JD Avelino St. & Burgos St.,from supplied list
+NODE,N10,JD Avelino St. & Navarro St.,from supplied list
+NODE,N11,JD Avelino St. & Nijaga St.,from supplied list
+NODE,N12,JD Avelino St. & Bugallon St.,from supplied list
+NODE,N13,Magsaysay Blvd. & Rosales Blvd.,from supplied list
+NODE,N14,Rosales Blvd. & Sen. Tomas Gomez St.,from supplied list
+NODE,N15,Rosales Blvd. & Rueda St.,from supplied list
+NODE,N16,Rosales Blvd. & Umbria St.,from supplied list
+NODE,N17,Rosales Blvd. & Burgos St.,from supplied list
+NODE,N18,Rosales Blvd. & Navarro St.,from supplied list
+NODE,N19,Rosales Blvd. & Nijaga St.,from supplied list
+NODE,N20,Magsaysay Blvd. & Rueda St.,from supplied list
+NODE,N21,Magsaysay Blvd. & Burgos St.,from supplied list
+NODE,N22,Cajurao St. & Sen. Tomas Gomez St.,from supplied list
+NODE,N23,Cajurao St. & Rueda St.,from supplied list
+NODE,N24,Cajurao St. & Umbria St.,from supplied list
+NODE,N25,Nijaga St. & Orquin St.,from supplied list
+NODE,N26,Burgos St. & Orquin St.,from supplied list
+EDGE,N01,N02,proposed - verify locally
+EDGE,N02,N03,proposed - verify locally
+EDGE,N03,N04,proposed - verify locally
+EDGE,N05,N06,proposed - verify locally
+EDGE,N06,N07,proposed - verify locally
+EDGE,N07,N08,proposed - verify locally
+EDGE,N08,N09,proposed - verify locally
+EDGE,N09,N10,proposed - verify locally
+EDGE,N10,N11,proposed - verify locally
+EDGE,N11,N12,proposed - verify locally
+EDGE,N14,N15,proposed - verify locally
+EDGE,N15,N16,proposed - verify locally
+EDGE,N16,N17,proposed - verify locally
+EDGE,N17,N18,proposed - verify locally
+EDGE,N18,N19,proposed - verify locally
+EDGE,N20,N13,proposed - verify locally
+EDGE,N13,N21,proposed - verify locally
+EDGE,N05,N14,proposed - verify locally
+EDGE,N06,N15,proposed - verify locally
+EDGE,N07,N16,proposed - verify locally
+EDGE,N09,N17,proposed - verify locally
+EDGE,N10,N18,proposed - verify locally
+EDGE,N11,N19,proposed - verify locally
+EDGE,N06,N20,proposed - verify locally
+EDGE,N09,N21,proposed - verify locally
+EDGE,N22,N23,proposed - verify locally
+EDGE,N23,N24,proposed - verify locally
+EDGE,N22,N05,proposed - verify locally
+EDGE,N23,N06,proposed - verify locally
+EDGE,N24,N07,proposed - verify locally
+EDGE,N11,N25,proposed - verify locally
+EDGE,N09,N26,proposed - verify locally
+EDGE,N25,N26,proposed - verify locally
